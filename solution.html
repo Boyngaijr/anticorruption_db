@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>การแก้ปัญหาการทุจริต | การป้องกันการทุจริต</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@400;500;600;700&family=Sarabun:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="solution">
+  <header class="site-header">
+    <nav class="container nav">
+      <a class="brand" href="index.html">
+        <svg class="logo" viewBox="0 0 120 120" aria-hidden="true"><path d="M60 6 L104 22 V58 C104 86 84 104 60 114 C36 104 16 86 16 58 V22 Z" fill="#d4af37"/><path d="M42 60 L55 73 L80 46" fill="none" stroke="#065f46" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        การป้องกันการทุจริต
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">หน้าแรก</a></li>
+        <li><a href="corruption.html">การทุจริต</a></li>
+        <li><a href="solution.html" class="active">การแก้ปัญหาการทุจริต</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <div class="big-icon">🛡️</div>
+      <h1>การแก้ปัญหา<span>การทุจริต</span></h1>
+      <p>การป้องกันการทุจริตเริ่มต้นได้จากตัวเรา มาเรียนรู้แนวทางและลงมือทำไปด้วยกัน</p>
+      <div class="toc">
+        <a href="#meaning">ความหมาย</a><a href="#guidelines">6 แนวทาง</a><a href="#examples">ตัวอย่าง</a><a href="#slogan">คำขวัญ</a><a href="#quiz">แบบทดสอบ</a><a href="#join">ร่วมลงชื่อ / แจ้งเบาะแส</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="meaning">
+    <div class="container">
+      <div class="section-head reveal"><span class="tag">MEANING</span><h2>การป้องกันการทุจริตคืออะไร</h2></div>
+      <div data-section="meaning" data-style="lead"><p class="loading">กำลังโหลด…</p></div>
+    </div>
+  </section>
+
+  <section class="block alt" id="guidelines">
+    <div class="container">
+      <div class="section-head reveal"><span class="tag">6 GUIDELINES</span><h2>6 แนวทางป้องกันการทุจริต</h2></div>
+      <div class="steps" data-section="guidelines" data-style="steps"></div>
+    </div>
+  </section>
+
+  <section class="block" id="examples">
+    <div class="container">
+      <div class="section-head reveal"><span class="tag">DAILY LIFE</span><h2>ตัวอย่างการป้องกันการทุจริตในชีวิตประจำวัน</h2></div>
+      <ul class="checklist good" data-section="examples" data-style="list"></ul>
+    </div>
+  </section>
+
+  <section class="slogan" id="slogan">
+    <div class="container" data-section="slogan" data-style="slogan"></div>
+  </section>
+
+  <section class="block alt" id="quiz">
+    <div class="container">
+      <div class="section-head reveal"><span class="tag">QUIZ</span><h2>แบบทดสอบความรู้</h2><p>ทดสอบความเข้าใจเรื่องการป้องกันการทุจริต</p></div>
+      <form class="quiz" id="quiz-form"><p class="loading">กำลังโหลดแบบทดสอบ…</p></form>
+    </div>
+  </section>
+
+  <section class="block" id="join">
+    <div class="container">
+      <div class="section-head reveal"><span class="tag">TAKE ACTION</span><h2>ร่วมลงมือต่อต้านการทุจริต</h2></div>
+      <div class="form-grid">
+        <!-- ร่วมลงชื่อ -->
+        <div class="panel reveal">
+          <h3>✍️ ร่วมลงชื่อ “ไม่โกง”</h3>
+          <p><span class="pledge-count" id="pledge-total">0</span> คนร่วมลงชื่อแล้ว</p>
+          <form id="pledge-form" style="margin-top:14px">
+            <div class="field"><label for="p-name">ชื่อ / ชื่อเล่น</label><input id="p-name" name="name" maxlength="100" required></div>
+            <div class="field"><label for="p-msg">คำมั่นสัญญาของฉัน</label><input id="p-msg" name="message" maxlength="255" placeholder="เช่น จะไม่ลอกข้อสอบเพื่อน"></div>
+            <button class="btn btn-gold" type="submit">ร่วมลงชื่อ</button>
+            <div class="msg" id="pledge-msg"></div>
+          </form>
+          <ul class="pledge-list" id="pledge-list"></ul>
+        </div>
+
+        <!-- แจ้งเบาะแส -->
+        <div class="panel reveal">
+          <h3>📢 แจ้งเบาะแสการทุจริต</h3>
+          <p>เมื่อพบเห็นการทุจริต อย่าเพิกเฉย! แจ้งได้ตามช่องทางต่อไปนี้</p>
+          <ul class="checklist good" style="margin-top:14px">
+            <li><span class="icon">🏫</span><div><b>ในโรงเรียน</b><span>แจ้งครูประจำชั้น ครูที่ปรึกษา หรือฝ่ายกิจการนักเรียน</span></div></li>
+            <li><span class="icon">📝</span><div><b>เตรียมข้อมูลให้ชัดเจน</b><span>เกิดอะไร ที่ไหน เมื่อไร มีหลักฐานอะไรบ้าง</span></div></li>
+            <li><span class="icon">🔒</span><div><b>ปกป้องตนเอง</b><span>ไม่ต้องเผชิญหน้าผู้กระทำผิดเอง และขอให้ปกปิดชื่อผู้แจ้งได้</span></div></li>
+          </ul>
+          <div class="hotlines">
+            <div class="hotline">☎️ <div><b>1205</b><br><small>สายด่วน ป.ป.ช.</small></div></div>
+            <div class="hotline">☎️ <div><b>1206</b><br><small>สายด่วน ป.ป.ท.</small></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer"><div class="container">© เว็บไซต์การป้องกันการทุจริต · งานวิชาคอมพิวเตอร์</div></footer>
+
+  <div class="offline-badge" id="offline-badge">โหมดออฟไลน์ (ยังไม่เชื่อมฐานข้อมูล)</div>
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

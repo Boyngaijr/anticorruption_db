@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>การป้องกันการทุจริต</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@400;500;600;700&family=Sarabun:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="home">
+  <div class="landing">
+    <main class="landing-main">
+      <div class="container hero">
+        <!-- ตราสัญลักษณ์ -->
+        <svg class="emblem" viewBox="0 0 120 120" aria-hidden="true">
+          <defs>
+            <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#f3dc8a"/><stop offset=".5" stop-color="#d4af37"/><stop offset="1" stop-color="#9c7408"/>
+            </linearGradient>
+          </defs>
+          <path d="M60 6 L104 22 V58 C104 86 84 104 60 114 C36 104 16 86 16 58 V22 Z" fill="url(#g1)"/>
+          <path d="M60 16 L95 29 V58 C95 80 79 95 60 103 C41 95 25 80 25 58 V29 Z" fill="#065f46"/>
+          <path d="M42 60 L55 73 L80 46" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+
+        <span class="eyebrow">Anti-Corruption · ร่วมสร้างสังคมโปร่งใส</span>
+        <h1>การป้องกัน<span>การทุจริต</span></h1>
+        <p class="lead">เรียนรู้ว่าการทุจริตคืออะไร และเราจะช่วยกันป้องกันและแก้ปัญหาได้อย่างไร — เลือกหัวข้อที่ต้องการด้านล่าง</p>
+
+        <div class="choice-grid">
+          <a class="choice-card one" href="corruption.html">
+            <div class="c-icon">⚠️</div>
+            <h2>การทุจริต</h2>
+            <p>ความหมาย รูปแบบ ผลกระทบ และตัวอย่างการทุจริตใกล้ตัว</p>
+            <span class="go">เข้าสู่หัวข้อ →</span>
+          </a>
+          <a class="choice-card two" href="solution.html">
+            <div class="c-icon">🛡️</div>
+            <h2>การแก้ปัญหาการทุจริต</h2>
+            <p>6 แนวทางป้องกัน ตัวอย่างในชีวิตประจำวัน แบบทดสอบ และร่วมลงชื่อ</p>
+            <span class="go">เข้าสู่หัวข้อ →</span>
+          </a>
+        </div>
+
+        <div class="stats-strip" aria-live="polite">
+          <div class="stat"><b id="stat-pledges">–</b><span>คนร่วมลงชื่อต่อต้านทุจริต</span></div>
+          <div class="stat"><b id="stat-contents">–</b><span>หัวข้อความรู้</span></div>
+          <div class="stat"><b id="stat-quiz">–</b><span>ข้อในแบบทดสอบ</span></div>
+        </div>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <div class="container">“ไม่โกง ไม่ทน ไม่เฉย ร่วมกันเปิดเผย สร้างสังคมโปร่งใส”</div>
+    </footer>
+  </div>
+
+  <div class="offline-badge" id="offline-badge">โหมดออฟไลน์ (ยังไม่เชื่อมฐานข้อมูล)</div>
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

@@ -13,7 +13,7 @@
 2. กด **Add file → Upload files** แล้วลากไฟล์ทั้งหมดในโฟลเดอร์นี้ขึ้นไป
    (ต้องให้ `index.html` อยู่ชั้นนอกสุดของ Repository) แล้วกด **Commit changes**
 3. ไปที่ **Settings → Pages** → Source เลือก **Deploy from a branch** → Branch เลือก **main** และ **/(root)** → **Save**
-4. รอ 1–2 นาที จะได้ลิงก์ `[https://boyngaijr.github.io/anticorruption_db/]`
+4. รอ 1–2 นาที จะได้ลิงก์ `https://<ชื่อผู้ใช้>.github.io/<ชื่อ-repository>/`
 
 ## แก้ไขเนื้อหา
 - เนื้อหาทุกหัวข้อและคำถามแบบทดสอบ อยู่ใน `assets/js/data.js`

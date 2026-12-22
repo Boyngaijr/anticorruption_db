@@ -45,7 +45,9 @@ const renderers = {
     <div class="lead-box reveal"><div class="icon">${esc(i.icon)}</div>
       <div><h3>${esc(i.title)}</h3><p>${esc(i.description)}</p></div></div>`).join(''),
   cards: (items) => items.map((i) => `
-    <article class="card reveal"><div class="icon">${esc(i.icon)}</div>
+    <article class="card reveal${i.image ? ' has-img' : ''}">${i.image
+      ? `<img class="card-img" src="${esc(i.image)}" alt="${esc(i.title)}" loading="lazy">`
+      : `<div class="icon">${esc(i.icon)}</div>`}
       <h3>${esc(i.title)}</h3><p>${esc(i.description)}</p></article>`).join(''),
   steps: (items) => items.map((i, n) => `
     <article class="step reveal"><div class="num">${n + 1}</div>

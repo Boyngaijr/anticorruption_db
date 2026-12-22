@@ -301,3 +301,11 @@ table.data tr:hover td { background: var(--ivory); }
   .lead-box { flex-direction: column; text-align: center; }
   .steps { grid-template-columns: 1fr; }
 }
+
+/* card with photo */
+.card.has-img { padding: 0; overflow: hidden; }
+.card.has-img .card-img { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; background: var(--emerald-100); transition: transform .4s; }
+.card.has-img:hover .card-img { transform: scale(1.05); }
+.card.has-img h3 { padding: 18px 22px 0; }
+.card.has-img p { padding: 0 22px 22px; }
+.photo-credit { text-align: center; font-size: .85rem; color: var(--muted); margin-top: 18px; }
